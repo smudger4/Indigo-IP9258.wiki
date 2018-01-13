@@ -3,7 +3,7 @@
 
 <strong>Indigo plugin to control the Aviosys IP9258 IP power switch</strong>
 
-The <a href="http://www.aviosys.com/9258st.html">AVIOSYS IP9258</a> is a 4 outlet power distribution switch that allows individual outlets to be switched on &amp; off remotely via a wired Ethernet connection. This plugin extends the <a href="http://www.perceptiveautomation.com/indigo/index.html">Perceptive Automation Indigo </a>Mac home automation application to support the IP9258 and allow each outlet to be configured and controlled as a separate device. Models supporting UK, European &amp; US power outlets are available.
+The <a href="http://www.aviosys.com/9258st.html">AVIOSYS IP9258</a> is a 4 outlet power distribution switch that allows individual outlets to be switched on &amp; off remotely via a wired Ethernet connection. This plugin extends the <a href="http://www.indigodomo.com/index.html">Perceptive Automation Indigo </a>Mac home automation application to support the IP9258 and allow each outlet to be configured and controlled as a separate device. Models supporting UK, European &amp; US power outlets are available.
 
 I’ve used these to replace X10 appliance modules where a number of devices need to be controlled within a small area (e.g. behind the TV) or where the devices being switched require a higher degree of reliability than can be achieved using X10.
 <h3>Installation</h3>
@@ -42,14 +42,14 @@ An outlet device will support the following operations:
 	<li>Toggle</li>
 	<li>Get status</li>
 </ul>
-Indigo V5 is required.
+Indigo V5 or later is required.
 <h3>Version History</h3>
 <ul>
 	<li>V1.0 - 28 October 2012 Initial release</li>
 	<li>V1.1 - 4 November 2012 Added code to maintain connection to improve performance</li>
         <li>V1.2 - 1 October 2013 Bug fixes</li>
         <li>V1.3 - 28 August 2016 Repackaged for Github distribution</li>
-        <li>V1.4 - 13 January 2018 Repackaged for Indigo Plugin Library submission
+        <li>V1.4 - 13 January 2018 Repackaged for Indigo Plugin Library submission</li>
 </ul>
 &nbsp;
 
