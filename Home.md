@@ -12,7 +12,8 @@ I’ve used these to replace X10 appliance modules where a number of devices nee
 	<li>Double-click on the IP9258.indigoPlugin file: Indigo will ask if you would like to install it</li>
 	<li>The plugin’s configuration screen will pop up. Just hit Save to carry on.</li>
 </ol>
-<img class="size-full wp-image-52 hd-full alignnone" style="width: 300px;" alt="Plugin config screen" src="http://nickandmeryl.com/wp-content/uploads/2013/10/plugin-config.png" width="300" height="270" data-large-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/plugin-config.png" data-full-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/plugin-config.png" />
+[[https://github.com/smudger4/Indigo-IP9258/blob/master/wiki-resources/plugin-config.png|alt=Plugin-config]]
+
 <h3>Configuration</h3>
 1. From within the Indigo Devices list, click “New” and create a device representing the first power outlet. In the example below, a hi-fi amplifier is connected to this outlet.
 
