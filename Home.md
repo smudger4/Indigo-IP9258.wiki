@@ -17,11 +17,11 @@ I’ve used these to replace X10 appliance modules where a number of devices nee
 <h3>Configuration</h3>
 1. From within the Indigo Devices list, click “New” and create a device representing the first power outlet. In the example below, a hi-fi amplifier is connected to this outlet.
 
-<img class="size-full wp-image-50 hd-full alignnone" style="width: 281px;" alt="Device Config 1" src="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config1.png" width="281" height="300" data-large-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config1.png" data-full-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config1.png" />
+[[https://github.com/smudger4/Indigo-IP9258/blob/master/wiki-resources/device-config1.png|alt=Device-config1]]
 
 2. Click on the “Edit Device Settings” button to display the detailed configuration screen
 
-<img class="size-full wp-image-51 hd-full alignnone" style="width: 300px;" alt="Device Config 2" src="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config2.png" width="300" height="270" data-large-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config2.png" data-full-rendition="http://nickandmeryl.com/wp-content/uploads/2013/10/device-config2.png" />
+[[https://github.com/smudger4/Indigo-IP9258/blob/master/wiki-resources/device-config2.png|alt=Device-config2]]
 
 The details are reasonably self-explanatory:
 <ul>
@@ -45,10 +45,11 @@ An outlet device will support the following operations:
 Indigo V5 is required.
 <h3>Version History</h3>
 <ul>
-	<li><a href="http://nickandmeryl.uk/wp-content/uploads/2013/10/IP9258_v1_0.zip">V1.0</a> - 28 October 2012 Initial release</li>
-	<li><a href="http://nickandmeryl.uk/wp-content/uploads/2013/10/IP9258_v1_1.zip">V1.1</a> - 4 November 2012 Added code to maintain connection to improve performance</li>
+	<li>V1.0 - 28 October 2012 Initial release</li>
+	<li>V1.1 - 4 November 2012 Added code to maintain connection to improve performance</li>
         <li>V1.2 - 1 October 2013 Bug fixes</li>
         <li>V1.3 - 28 August 2016 Repackaged for Github distribution</li>
+        <li>V1.4 - 13 January 2018 Repackaged for Indigo Plugin Library submission
 </ul>
 &nbsp;
 
