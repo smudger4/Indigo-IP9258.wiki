@@ -17,11 +17,11 @@ I’ve used these to replace X10 appliance modules where a number of devices nee
 <h3>Configuration</h3>
 1. From within the Indigo Devices list, click “New” and create a device representing the first power outlet. In the example below, a hi-fi amplifier is connected to this outlet.
 
-[[https://github.com/smudger4/Indigo-IP9258/blob/master/wiki-resources/device-config1.png|alt=Device-config1]]
+[[https://github.com/smudger4/Indigo-IP9258/blob/master/docs/device-config1.png|alt=Device-config1]]
 
 2. Click on the “Edit Device Settings” button to display the detailed configuration screen
 
-[[https://github.com/smudger4/Indigo-IP9258/blob/master/wiki-resources/device-config2.png|alt=Device-config2]]
+[[https://github.com/smudger4/Indigo-IP9258/blob/master/docs/device-config2.png|alt=Device-config2]]
 
 The details are reasonably self-explanatory:
 <ul>
